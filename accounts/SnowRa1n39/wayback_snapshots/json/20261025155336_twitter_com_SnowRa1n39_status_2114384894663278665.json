@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2114375133020496098",
+    "created_at": "2026-10-25T15:53:36.000Z",
+    "display_text_range": [
+      11,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T16:53:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114384894663278665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2035888032780529664",
+          "start": 0,
+          "username": "ELRapenty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114384894663278665",
+    "in_reply_to_user_id": "2035888032780529664",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114375133020496098",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ELRapenty 我od从w5实力掉到w3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2114375133020496098",
+        "created_at": "2026-10-25T15:53:36.000Z",
+        "display_text_range": [
+          11,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114384894663278665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2035888032780529664",
+              "start": 0,
+              "username": "ELRapenty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114384894663278665",
+        "in_reply_to_user_id": "2035888032780529664",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114375133020496098",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ELRapenty 我od从w5实力掉到w3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035888032780529664",
+        "conversation_id": "2114375133020496098",
+        "created_at": "2026-10-25T15:14:49.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:14:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114375133020496098"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114375133020496098",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近稍微有点od倾向。\n原因是现生朋友od之后舞萌飞升了打出了很多牛逼的成绩。\n并且他和我说确实用，但他不让我也尝试。\n我现在害怕我o了之后舞萌没提升还让自己染上坏习惯。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114384894663278665",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 118,
+          "like_count": 3927,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 298
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T01:15:31.000Z",
+        "description": "bice是我的口癖。不nice的意思/callme EL/07/\n爱无能产物/音游/酒精奴隶/欢迎来互fo/无条件回fo/欢迎和我交友/\n拥有过抑郁史但已痊愈，DM可以为您提供帮助。\n直fo致歉就是喜欢您的文字。\n祝您今日安康。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/el731",
+                "end": 23,
+                "expanded_url": "https://ngl.link/el731",
+                "start": 0,
+                "url": "https://t.co/8ypJqtcfWC"
+              }
+            ]
+          }
+        },
+        "id": "2035888032780529664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114378883147702734",
+        "name": "EL_73",
+        "pinned_tweet_id": "2109245393448075529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035888032780529664/1791040387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106402162704359424/fdiDCcxt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 284,
+          "like_count": 1314,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 471
+        },
+        "url": "https://t.co/8ypJqtcfWC",
+        "username": "ELRapenty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2109193191723593795",
+    "created_at": "2026-10-11T08:03:38.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T09:03:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109193191723593795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1527548617870872576",
+          "start": 3,
+          "username": "263juta"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109193191723593795",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 338
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108901482217238735",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @263juta: ᴗ͈ˬᴗ͈ ⠀ ⠀ ᯤ ᯅ ᯤ ⠀ ⠀ ¬_¬ ⠀ ⠀ ᯣ_ᯣ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᷄ࡇ•᷅ ⠀ ⠀ &gt;ᯅ&lt; ⠀ ⠀ ಠ_ಠ ⠀ ⠀ ˃̵ᴗ˂̵ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᎔• ⠀ ⠀ ᓀ‸ᓂ ⠀ ⠀ ᵔ⤙ᵔ ⠀ ⠀ •︡ᯅ•︠…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2109193191723593795",
+        "created_at": "2026-10-11T08:03:38.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:03:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109193191723593795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1527548617870872576",
+              "start": 3,
+              "username": "263juta"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109193191723593795",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 338
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108901482217238735",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @263juta: ᴗ͈ˬᴗ͈ ⠀ ⠀ ᯤ ᯅ ᯤ ⠀ ⠀ ¬_¬ ⠀ ⠀ ᯣ_ᯣ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᷄ࡇ•᷅ ⠀ ⠀ &gt;ᯅ&lt; ⠀ ⠀ ಠ_ಠ ⠀ ⠀ ˃̵ᴗ˂̵ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᎔• ⠀ ⠀ ᓀ‸ᓂ ⠀ ⠀ ᵔ⤙ᵔ ⠀ ⠀ •︡ᯅ•︠…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1527548617870872576",
+        "conversation_id": "2108901482217238735",
+        "created_at": "2026-10-10T12:44:29.000Z",
+        "display_text_range": [
+          0,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:44:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108901482217238735"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108901482217238735",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {},
+          "text": "ᴗ͈ˬᴗ͈ ⠀ ⠀ ᯤ ᯅ ᯤ ⠀ ⠀ ¬_¬ ⠀ ⠀ ᯣ_ᯣ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᷄ࡇ•᷅ ⠀ ⠀ >ᯅ< ⠀ ⠀ ಠ_ಠ ⠀ ⠀ ˃̵ᴗ˂̵ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᎔• ⠀ ⠀ ᓀ‸ᓂ ⠀ ⠀ ᵔ⤙ᵔ ⠀ ⠀ •︡ᯅ•︠ ⠀\n\nꪔ̤̱　ᴗ ·̫ ᴗ　･o･　˃̵ᴗ˂̵　·ꙫ·　˙³˙　˙Ⱉ˙ 　\n\n◞‸◟　•ᴥ•　`з´　˘ᗜ˘　ᵔᴥᵔ　°⌓°　 •̆₃•̑ \n\n˃̵ ֊ ˂̵　˶’ᵕ‘˶　´••` 　ᵔ⤙ᵔ 　 ͒•∘̬• ͒　•᎔•　՞••՞\n\n¬_¬　ᙏ̤̫　ᕑᗢᓫ 　ꪔ̤̥　. ̫ .　ꪔ̤̮　ꈍꈊꈍ￼\n\n⑉･̆-･̆⑉ ⠀ ⠀ ˙Ⱉ˙ ⠀ ⠀ ՞߹ - ߹՞ ⠀ ⠀ ˶’ᵕ‘˶ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n·ꙫ· ⠀ ⠀ ˶ᵒ̴̶̷᷄‸ᵒ̴̶̷̥᷅˶ ⠀ ⠀ ͒•∘̬• ͒ ⠀ ⠀ ˃ 𖥦 ˂ ⠀"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1232,
+          "impression_count": 75505,
+          "like_count": 1801,
+          "quote_count": 10,
+          "reply_count": 1,
+          "retweet_count": 338
+        },
+        "reply_settings": "everyone",
+        "text": "ᴗ͈ˬᴗ͈ ⠀ ⠀ ᯤ ᯅ ᯤ ⠀ ⠀ ¬_¬ ⠀ ⠀ ᯣ_ᯣ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᷄ࡇ•᷅ ⠀ ⠀ &gt;ᯅ&lt; ⠀ ⠀ ಠ_ಠ ⠀ ⠀ ˃̵ᴗ˂̵ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n•᎔• ⠀ ⠀ ᓀ‸ᓂ ⠀ ⠀ ᵔ⤙ᵔ ⠀ ⠀ •︡ᯅ•︠ ⠀\n\nꪔ̤̱　ᴗ ·̫ ᴗ　･o･　˃̵ᴗ˂̵　·ꙫ·　˙³˙　˙Ⱉ˙ 　\n\n◞‸◟　•ᴥ•　`з´　˘ᗜ˘　ᵔᴥᵔ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109193191723593795",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 99,
+          "like_count": 2670,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-20T07:16:04.000Z",
+        "description": "𓍢ִ໋🌷‌֒  abt outfits, rekomendasi, review & thread random 👉  https://t.co/IKTJikCE9S",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "twitter.com/263juta/status…",
+                "end": 83,
+                "expanded_url": "https://twitter.com/263juta/status/1546763817136562178?t=gnIvh7JR1BNLCgH9Rst6ug&s=19",
+                "start": 60,
+                "url": "https://t.co/IKTJikCE9S"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/voc_shopee",
+                "end": 23,
+                "expanded_url": "https://t.me/voc_shopee",
+                "start": 0,
+                "url": "https://t.co/y2I4j6xAYX"
+              }
+            ]
+          }
+        },
+        "id": "1527548617870872576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109173903079960928",
+        "name": "𝙖 𝙧𝙞𝙨",
+        "pinned_tweet_id": "1858855671950630943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1527548617870872576/1697795688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1719287214021263360/lqQ7jXP8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115184,
+          "following_count": 513,
+          "like_count": 5301,
+          "listed_count": 1227,
+          "media_count": 11883,
+          "tweet_count": 22810
+        },
+        "url": "https://t.co/y2I4j6xAYX",
+        "username": "263juta",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

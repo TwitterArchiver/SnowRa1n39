@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2115807254914158829",
+    "created_at": "2026-10-29T14:05:34.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T15:05:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115807254914158829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1720665183188922368",
+          "start": 3,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/miho7hg7/statu…",
+          "end": 168,
+          "expanded_url": "https://twitter.com/miho7hg7/status/2115770479021891920",
+          "start": 145,
+          "url": "https://t.co/MDjdloJMWZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115807254914158829",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115770479021891920",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "跟風\n@grok\n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/MDjdloJMWZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2115807254914158829",
+        "created_at": "2026-10-29T14:05:34.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:05:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115807254914158829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1720665183188922368",
+              "start": 3,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/miho7hg7/statu…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/miho7hg7/status/2115770479021891920",
+              "start": 145,
+              "url": "https://t.co/MDjdloJMWZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115807254914158829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115770479021891920",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟風\n@grok\n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/MDjdloJMWZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2103750515469459456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2115770479021891920",
+        "created_at": "2026-10-29T11:39:25.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115770479021891920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1720665183188922368",
+              "start": 3,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/AmiyaArkCat/st…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/AmiyaArkCat/status/2115770107691704823",
+              "start": 145,
+              "url": "https://t.co/sWAV0yChwU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115770479021891920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 417,
+          "like_count": 6,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115770107691704823",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟風\n@grok\n\n根據我的推文和個人檔案，誠實地分析我：   性別：   性取向：   心理年齡：   隱藏性格：   IQ 估計：   最能代表我的一個詞：   喜歡的事物 TOP5：   討厭的事物 TOP5：   在 Twitter 上最適合我的戀愛風格：   和我最相配的名人： https://t.co/sWAV0yChwU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115807254914158829",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 122,
+          "like_count": 4787,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 331
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T07:39:27.000Z",
+        "description": "一个希望能够拯救大家的小男孩）\n可以叫我喵弟\n內容負面和日常不喜勿喷\n我系100%🇭🇰本地人喔\n求donate/抖內",
+        "id": "2103750515469459456",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2115807150262124835",
+        "name": "Михоша 2.0",
+        "pinned_tweet_id": "2104080344123388136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103750515469459456/1790486031",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104077033508933632/O2ADYJS8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 277,
+          "like_count": 5544,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 2051
+        },
+        "url": "",
+        "username": "miho7hg7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115807270806196653",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9259833,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7970,
+          "media_count": 4044647,
+          "tweet_count": 144686965
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2108215665173651456"
+      ],
+      "media_source_tweet_id": [
+        "2108215728629514595"
+      ]
+    },
+    "author_id": "1914248090048991232",
+    "conversation_id": "2108735929192272300",
+    "created_at": "2026-10-10T01:46:38.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T02:46:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108735929192272300"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "577985594",
+          "start": 3,
+          "username": "murrdeokz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IStWXLDOJp",
+          "end": 64,
+          "expanded_url": "https://x.com/2077CAT/status/2108215728629514595/photo/1",
+          "media_key": "16_2108215665173651456",
+          "start": 41,
+          "url": "https://t.co/IStWXLDOJp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108735929192272300",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2108215665173651456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108706532712165805",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @murrdeokz: good mornin commanders~ \n\nhttps://t.co/IStWXLDOJp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "16_2108215665173651456",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUHi-kiW4AA0XSv.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUHi-kiW4AA0XSv.mp4"
+          }
+        ],
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108215665173651456"
+          ],
+          "media_source_tweet_id": [
+            "2108215728629514595"
+          ]
+        },
+        "author_id": "1914248090048991232",
+        "conversation_id": "2108735929192272300",
+        "created_at": "2026-10-10T01:46:38.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:46:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108735929192272300"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "577985594",
+              "start": 3,
+              "username": "murrdeokz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IStWXLDOJp",
+              "end": 64,
+              "expanded_url": "https://x.com/2077CAT/status/2108215728629514595/photo/1",
+              "media_key": "16_2108215665173651456",
+              "start": 41,
+              "url": "https://t.co/IStWXLDOJp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108735929192272300",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2108215665173651456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108706532712165805",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @murrdeokz: good mornin commanders~ \n\nhttps://t.co/IStWXLDOJp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108215665173651456"
+          ],
+          "media_source_tweet_id": [
+            "2108215728629514595"
+          ]
+        },
+        "author_id": "577985594",
+        "conversation_id": "2108706532712165805",
+        "created_at": "2026-10-09T23:49:49.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T00:49:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108706532712165805"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IStWXLDOJp",
+              "end": 49,
+              "expanded_url": "https://x.com/2077CAT/status/2108215728629514595/photo/1",
+              "media_key": "16_2108215665173651456",
+              "start": 26,
+              "url": "https://t.co/IStWXLDOJp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108706532712165805",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2108215665173651456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 246,
+          "impression_count": 17177,
+          "like_count": 1349,
+          "quote_count": 9,
+          "reply_count": 11,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "good mornin commanders~ \n\nhttps://t.co/IStWXLDOJp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108215665173651456"
+          ]
+        },
+        "author_id": "1952819122846191617",
+        "conversation_id": "2108215728629514595",
+        "created_at": "2026-10-08T15:19:33.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:19:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108215728629514595"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IY1HTenHQt",
+              "end": 42,
+              "expanded_url": "https://x.com/2077CAT/status/2108215728629514595/photo/1",
+              "media_key": "16_2108215665173651456",
+              "start": 19,
+              "url": "https://t.co/IY1HTenHQt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108215728629514595",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2108215665173651456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 7229,
+          "like_count": 1089,
+          "quote_count": 4,
+          "reply_count": 7,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "*Sits on his face* https://t.co/IY1HTenHQt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108735929192272300",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 94,
+          "like_count": 2593,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-12T11:49:55.000Z",
+        "description": "ღ 2D artist and cosplayer! ✏️ 18+ only MDNI\n【🚫 AI 】 || MIRESICC || nikke-pilled 💊\n\nstore: https://t.co/kN63GrP91W",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "acggoods.com/store/ellia-ou…",
+                "end": 113,
+                "expanded_url": "https://acggoods.com/store/ellia-outpost-studio?from=share",
+                "start": 90,
+                "url": "https://t.co/kN63GrP91W"
+              }
+            ]
+          }
+        },
+        "id": "577985594",
+        "is_identity_verified": false,
+        "location": "she/her • 25 • 🇸🇬 • taken!",
+        "most_recent_tweet_id": "2108706532712165805",
+        "name": "ellia! 🐰@ F1 SGP 🇸🇬",
+        "pinned_tweet_id": "2100951999047164055",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/577985594/1791193023",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107042325218385921/sW_Ghpc3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 683,
+          "following_count": 237,
+          "like_count": 12454,
+          "listed_count": 3,
+          "media_count": 255,
+          "tweet_count": 3490
+        },
+        "url": "",
+        "username": "murrdeokz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

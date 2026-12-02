@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2116950934442103018",
+    "created_at": "2026-11-02T07:43:31.000Z",
+    "display_text_range": [
+      8,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T08:43:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117160664066367577"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2111888066130636800",
+          "start": 0,
+          "username": "3j1yjt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117160664066367577",
+    "in_reply_to_user_id": "2111888066130636800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116950934442103018",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3j1yjt 四年了没问题"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2116950934442103018",
+        "created_at": "2026-11-02T07:43:31.000Z",
+        "display_text_range": [
+          8,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:43:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117160664066367577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2111888066130636800",
+              "start": 0,
+              "username": "3j1yjt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117160664066367577",
+        "in_reply_to_user_id": "2111888066130636800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116950934442103018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3j1yjt 四年了没问题"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111888066130636800",
+        "conversation_id": "2116950934442103018",
+        "created_at": "2026-11-01T17:50:08.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T18:50:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116950934442103018"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116950934442103018",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4006,
+          "like_count": 48,
+          "quote_count": 2,
+          "reply_count": 30,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🎤查询 oder 们的 od 频率，如果天天 o 一个月会不会暴毙（。）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117160664066367577",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 125,
+          "like_count": 5011,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 334
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T18:33:47.000Z",
+        "description": "=小能/能能，生理女，自认无性别，\n全性向友好\n温和建制已成年社畜，经济独立有收入，买药秒打钱，开心会多给奶茶钱凑整，无雷点，我很好说话。\n会习惯回fo\n主页无内容是因为现生忙不在网上社交，习惯性回 fo，不是\n只买药不混圈，不扩列，关注你是为了买药或者对你感兴趣，不懂药圈规矩致歉，只负责打钱投喂。\n\n+昇♪天+",
+        "id": "2111888066130636800",
+        "is_identity_verified": false,
+        "location": "天國薬局",
+        "most_recent_tweet_id": "2117119537665777763",
+        "name": "愛無能",
+        "pinned_tweet_id": "2116533777879237117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111888066130636800/1793102681",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111888706160541696/BMlOurKl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 116,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "3j1yjt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

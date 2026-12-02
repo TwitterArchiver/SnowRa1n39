@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2115266232379461863",
+    "created_at": "2026-10-28T04:37:38.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T05:37:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115301944298541388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1630054577511997440",
+          "start": 0,
+          "username": "ch95032580"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115301944298541388",
+    "in_reply_to_user_id": "1630054577511997440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115266232379461863",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ch95032580 好贵…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2115266207020695552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrvaHrbQAA_-1d.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2115266220748689408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrva60b0AA-Aaz.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2115266232379461863",
+        "created_at": "2026-10-28T04:37:38.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:37:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115301944298541388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1630054577511997440",
+              "start": 0,
+              "username": "ch95032580"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115301944298541388",
+        "in_reply_to_user_id": "1630054577511997440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115266232379461863",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ch95032580 好贵…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115266207020695552",
+            "3_2115266220748689408"
+          ]
+        },
+        "author_id": "1630054577511997440",
+        "conversation_id": "2115266232379461863",
+        "created_at": "2026-10-28T02:15:44.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115266232379461863"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e3GmfPqH9G",
+              "end": 42,
+              "expanded_url": "https://x.com/ch95032580/status/2115266232379461863/photo/1",
+              "media_key": "3_2115266207020695552",
+              "start": 19,
+              "url": "https://t.co/e3GmfPqH9G"
+            },
+            {
+              "display_url": "pic.x.com/e3GmfPqH9G",
+              "end": 42,
+              "expanded_url": "https://x.com/ch95032580/status/2115266232379461863/photo/1",
+              "media_key": "3_2115266220748689408",
+              "start": 19,
+              "url": "https://t.co/e3GmfPqH9G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115266232379461863",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115266207020695552"
+          },
+          {
+            "media_key": "3_2115266220748689408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "拼多多bron已复活，这商家还套个皮 https://t.co/e3GmfPqH9G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115301944298541388",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 122,
+          "like_count": 4475,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 315
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-27T03:58:04.000Z",
+        "description": "oder/穿孔/不割  这里是烈日，会偶尔出售自己用不完的💊，少量贴身原味回点血喵，互fo欢迎，没看到请私信我\n我的ngl：https://t.co/n7FFP9hOfi\n防走丢tg：@thesun324909",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 92,
+                "username": "thesun324909"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/lion200403",
+                "end": 85,
+                "expanded_url": "https://ngl.link/lion200403",
+                "start": 62,
+                "url": "https://t.co/n7FFP9hOfi"
+              }
+            ]
+          }
+        },
+        "id": "1630054577511997440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2115288102650737056",
+        "name": "烈日",
+        "pinned_tweet_id": "2107694342819439072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1630054577511997440/1790992742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108170733075722240/SP_OVxor_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 245,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 236
+        },
+        "url": "",
+        "username": "ch95032580",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2110320862159409272",
+    "created_at": "2026-10-14T11:29:10.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T12:29:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110332078101557441"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1800455049468149760",
+          "start": 0,
+          "username": "Mg500N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110332078101557441",
+    "in_reply_to_user_id": "1800455049468149760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110320862159409272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mg500N 大神吓哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110320854202769408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUldosza4AAcgsI.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2110320862159409272",
+        "created_at": "2026-10-14T11:29:10.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T12:29:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110332078101557441"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1800455049468149760",
+              "start": 0,
+              "username": "Mg500N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110332078101557441",
+        "in_reply_to_user_id": "1800455049468149760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110320862159409272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mg500N 大神吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110320854202769408"
+          ]
+        },
+        "author_id": "1800455049468149760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110320862159409272",
+        "created_at": "2026-10-14T10:44:36.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:44:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110320862159409272"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ps6Uy1D5X4",
+              "end": 53,
+              "expanded_url": "https://x.com/Mg500N/status/2110320862159409272/photo/1",
+              "media_key": "3_2110320854202769408",
+              "start": 30,
+              "url": "https://t.co/Ps6Uy1D5X4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110320862159409272",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110320854202769408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "会打了之后我挺喜欢打圣诞了虽然还是抽奖但是至少开头基本稳p https://t.co/Ps6Uy1D5X4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110332078101557441",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106,
+          "following_count": 114,
+          "like_count": 3078,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 270
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T09:08:37.000Z",
+        "description": "06｜沪｜负能｜生心男｜中抑重焦｜割｜酒精｜尼古丁｜友跨｜\n微查成分互fo致歉…",
+        "id": "1800455049468149760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110320862159409272",
+        "name": "Yuk1iii",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800455049468149760/1777478713",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049519305612820480/YXBxKtmK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 240,
+          "like_count": 895,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 415
+        },
+        "url": "",
+        "username": "Mg500N",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

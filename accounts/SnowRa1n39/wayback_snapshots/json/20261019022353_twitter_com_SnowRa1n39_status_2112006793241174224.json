@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1914248090048991232",
+    "conversation_id": "2112006793241174224",
+    "created_at": "2026-10-19T02:23:53.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:23:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112006793241174224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2064629555688833024",
+          "start": 3,
+          "username": "ivioltmp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112006793241174224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111521512163582428",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ivioltmp: 请不要嫌我烦，我天天od活不久的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1914248090048991232",
+        "conversation_id": "2112006793241174224",
+        "created_at": "2026-10-19T02:23:53.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:23:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112006793241174224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2064629555688833024",
+              "start": 3,
+              "username": "ivioltmp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112006793241174224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111521512163582428",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ivioltmp: 请不要嫌我烦，我天天od活不久的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064629555688833024",
+        "conversation_id": "2111521512163582428",
+        "created_at": "2026-10-17T18:15:33.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:15:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111521512163582428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhiyeranxi/sta…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/zhiyeranxi/status/2111513655582089290",
+              "start": 17,
+              "url": "https://t.co/DvUNpFM0yB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111521512163582428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111513655582089290",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请不要嫌我烦，我天天od活不久的 https://t.co/DvUNpFM0yB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112006793241174224",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 117,
+          "like_count": 3439,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 283
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T08:45:21.000Z",
+        "description": "mtx 病人\n和我交友，和我互fo\n出售一些不明物质中\n扭曲的地下室人，但还在伸出手\n先别说话，再别康桥",
+        "id": "2064629555688833024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111910100114067839",
+        "name": "cérine🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110551906817069501",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064629555688833024/1784377405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111960279190061056/XmB6G5uW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 74,
+          "like_count": 533,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "ivioltmp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

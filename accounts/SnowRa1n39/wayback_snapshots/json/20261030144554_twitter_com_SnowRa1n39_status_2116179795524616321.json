@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116179778378276864"
+      ]
+    },
+    "author_id": "1914248090048991232",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116179795524616321",
+    "created_at": "2026-10-30T14:45:54.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T15:45:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116179795524616321"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1880152342324293632",
+          "start": 1,
+          "username": "xiaoyi00114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3HjwNXduGw",
+          "end": 53,
+          "expanded_url": "https://x.com/SnowRa1n39/status/2116179795524616321/photo/1",
+          "media_key": "3_2116179778378276864",
+          "start": 30,
+          "url": "https://t.co/3HjwNXduGw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116179795524616321",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116179778378276864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "从@xiaoyi00114514 处购入的字母，开心好评🥰 https://t.co/3HjwNXduGw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2116179778378276864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4uS-MaIAA9so3.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116179778378276864"
+          ]
+        },
+        "author_id": "1914248090048991232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116179795524616321",
+        "created_at": "2026-10-30T14:45:54.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:45:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116179795524616321"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1880152342324293632",
+              "start": 1,
+              "username": "xiaoyi00114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3HjwNXduGw",
+              "end": 53,
+              "expanded_url": "https://x.com/SnowRa1n39/status/2116179795524616321/photo/1",
+              "media_key": "3_2116179778378276864",
+              "start": 30,
+              "url": "https://t.co/3HjwNXduGw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116179795524616321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116179778378276864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从@xiaoyi00114514 处购入的字母，开心好评🥰 https://t.co/3HjwNXduGw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T09:22:06.000Z",
+        "description": "我是蓝",
+        "id": "1914248090048991232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116179795524616321",
+        "name": "⋆⁺₊⋆嗳寺藍໒꒱ 🩵 ෆ",
+        "pinned_tweet_id": "2076304115391742376",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914248090048991232/1745232059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076305737337520128/LD4NQoCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 123,
+          "like_count": 4895,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 334
+        },
+        "url": "",
+        "username": "SnowRa1n39",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-17T07:17:18.000Z",
+        "description": "我是亦子 戒普瑞版。\n我最好的朋友@JustMonika97899 @non527523328701\n私信基本都会回！\n联系不上、各种问题都可以加这个🐧3935158744\n互fo会查成分 我很温良不买问问也没关系",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 17,
+                "username": "JustMonika97899"
+              },
+              {
+                "end": 50,
+                "start": 34,
+                "username": "non527523328701"
+              }
+            ]
+          }
+        },
+        "id": "1880152342324293632",
+        "is_identity_verified": false,
+        "location": "右美沙芬栖息之处",
+        "most_recent_tweet_id": "2116123845887504511",
+        "name": "亦子亦子❄️ （右美普瑞有售",
+        "pinned_tweet_id": "2113514027922108709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880152342324293632/1792147589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 480,
+          "like_count": 2461,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 263
+        },
+        "url": "",
+        "username": "xiaoyi00114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
